@@ -1,10 +1,14 @@
 import type {Metadata} from 'next';
-import { Inter, Plus_Jakarta_Sans } from 'next/font/google';
+import { Poppins, Plus_Jakarta_Sans } from 'next/font/google';
 import './globals.css';
 import { cn } from '@/lib/utils';
 import { Toaster } from '@/components/ui/toaster';
 
-const fontBody = Inter({ subsets: ['latin'], variable: '--font-body' });
+const fontBody = Poppins({
+  subsets: ['latin'],
+  variable: '--font-body',
+  weight: ['400', '500', '600', '700'],
+});
 
 const fontHeadline = Plus_Jakarta_Sans({
   subsets: ['latin'],
